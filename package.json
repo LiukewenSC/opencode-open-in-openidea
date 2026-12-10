@@ -1,0 +1,43 @@
+{
+  "name": "@liukewen/opencode-open-in-openidea",
+  "version": "0.1.0",
+  "description": "OpenCode Desktop (Windows): add \"Open in OpenIDEA\" to the project path menu, opening the project through OpenIDEA's recent-project route so it follows the IDE's \"Open project in\" setting.",
+  "exports": {
+    "./gui-experimental": "./gui-experimental.cjs"
+  },
+  "files": [
+    "gui-experimental.cjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "openidea",
+    "jetbrains",
+    "intellij-idea",
+    "windows",
+    "open-in"
+  ],
+  "license": "MIT",
+  "author": "liukewen",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LiukewenSC/opencode-open-in-openidea.git"
+  },
+  "homepage": "https://github.com/LiukewenSC/opencode-open-in-openidea#readme",
+  "bugs": {
+    "url": "https://github.com/LiukewenSC/opencode-open-in-openidea/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --check gui-experimental.cjs && node test/bundle.test.cjs",
+    "pack:check": "npm pack --dry-run"
+  }
+}
