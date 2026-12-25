@@ -1,0 +1,8 @@
+id = "open-in-openidea"
+name = "Open in OpenIDEA"
+version = "0.2.0"
+contract = "1.15"
+description = "Adds Open in OpenIDEA to the session location menu"
+entry = "init.js"
+os = ["windows"]
+capabilities = ["process"]

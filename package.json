@@ -1,12 +1,12 @@
 {
   "name": "@liukewen/opencode-open-in-openidea",
-  "version": "0.1.0",
-  "description": "OpenCode Desktop (Windows): add \"Open in OpenIDEA\" to the project path menu, opening the project through OpenIDEA's recent-project route so it follows the IDE's \"Open project in\" setting.",
+  "version": "0.2.0",
+  "description": "OpenCode Desktop (Windows): add \"Open in OpenIDEA\" to the session location menu, opening the project through OpenIDEA's recent-project route so it follows the IDE's \"Open project in\" setting.",
   "exports": {
-    "./gui-experimental": "./gui-experimental.cjs"
+    "./gui-experimental": "./gui/plugin.toml"
   },
   "files": [
-    "gui-experimental.cjs",
+    "gui",
     "README.md",
     "LICENSE"
   ],
@@ -37,7 +37,7 @@
     "node": ">=18"
   },
   "scripts": {
-    "test": "node --check gui-experimental.cjs && node test/bundle.test.cjs",
+    "test": "node --check gui/init.js && node --check gui/launch.js && node test/bundle.test.cjs",
     "pack:check": "npm pack --dry-run"
   }
 }
